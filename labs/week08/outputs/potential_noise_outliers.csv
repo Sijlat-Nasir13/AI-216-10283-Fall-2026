@@ -1,0 +1,2 @@
+source_row,observation_id,space_id,space_type,observed_date,hour,occupied_seats,seat_capacity,noise_db,temperature_c,occupancy_ratio,noise_was_missing,temperature_was_missing
+23,OBS-022,G201,group,2026-10-06,9,7.0,12,94.0,22.9,0.5833333333333334,False,False

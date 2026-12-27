@@ -1,0 +1,151 @@
+{
+    "source_rows": 46,
+    "source_columns": 9,
+    "exact_duplicate_rows": 1,
+    "conflicting_id_rows": 1,
+    "unique_observation_ids_before_reconciliation": 44,
+    "raw_category_variants": [
+        {
+            "raw_category": "quiet",
+            "count": 8
+        },
+        {
+            "raw_category": "Quiet Zone",
+            "count": 6
+        },
+        {
+            "raw_category": " QUIET ",
+            "count": 5
+        },
+        {
+            "raw_category": "Quiet",
+            "count": 4
+        },
+        {
+            "raw_category": "group",
+            "count": 4
+        },
+        {
+            "raw_category": "computer",
+            "count": 4
+        },
+        {
+            "raw_category": "Group",
+            "count": 3
+        },
+        {
+            "raw_category": " COMPUTER ",
+            "count": 3
+        },
+        {
+            "raw_category": " GROUP ",
+            "count": 2
+        },
+        {
+            "raw_category": "Group Study",
+            "count": 2
+        },
+        {
+            "raw_category": "Computer Lab",
+            "count": 2
+        },
+        {
+            "raw_category": "Computer",
+            "count": 2
+        },
+        {
+            "raw_category": "event",
+            "count": 1
+        }
+    ],
+    "missingness": [
+        {
+            "column": "source_row",
+            "missing_count": 0,
+            "missing_percentage": 0.0
+        },
+        {
+            "column": "observation_id",
+            "missing_count": 0,
+            "missing_percentage": 0.0
+        },
+        {
+            "column": "space_id",
+            "missing_count": 0,
+            "missing_percentage": 0.0
+        },
+        {
+            "column": "space_type",
+            "missing_count": 0,
+            "missing_percentage": 0.0
+        },
+        {
+            "column": "observed_date",
+            "missing_count": 0,
+            "missing_percentage": 0.0
+        },
+        {
+            "column": "hour",
+            "missing_count": 0,
+            "missing_percentage": 0.0
+        },
+        {
+            "column": "occupied_seats",
+            "missing_count": 1,
+            "missing_percentage": 2.17
+        },
+        {
+            "column": "seat_capacity",
+            "missing_count": 0,
+            "missing_percentage": 0.0
+        },
+        {
+            "column": "noise_db",
+            "missing_count": 4,
+            "missing_percentage": 8.7
+        },
+        {
+            "column": "temperature_c",
+            "missing_count": 3,
+            "missing_percentage": 6.52
+        }
+    ],
+    "invalid_unique_rows": 8,
+    "valid_unique_rows": 36,
+    "excluded_source_rows": 10,
+    "missing_noise_valid_before_fill": 4,
+    "missing_temperature_valid_before_fill": 3,
+    "canonical_space_types": [
+        "computer",
+        "group",
+        "quiet"
+    ],
+    "noise_outliers": 1,
+    "outlier_limits": {
+        "noise_q1": 45.825,
+        "noise_q3": 57.125,
+        "noise_iqr": 11.299999999999997,
+        "noise_lower_limit": 28.875000000000007,
+        "noise_upper_limit": 74.07499999999999
+    },
+    "plot_information": {
+        "scatter_observations": 33,
+        "scatter_missing_temperature": 3,
+        "noise_observations_by_category": {
+            "computer": 8,
+            "group": 8,
+            "quiet": 16
+        }
+    },
+    "policy_notes": [
+        "Original source CSV is never modified.",
+        "First occurrence wins for duplicate observation IDs.",
+        "Exact duplicates and conflicting IDs are recorded separately.",
+        "Only documented category aliases are normalized.",
+        "Invalid observations are excluded with recorded reasons.",
+        "Missing optional measurements remain missing.",
+        "Occupancy ratio is calculated using occupied seats divided by capacity.",
+        "IQR outliers are flagged but never automatically deleted.",
+        "All output files are regenerated on every run."
+    ]
+}

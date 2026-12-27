@@ -1,0 +1,3 @@
+source_row,observation_id,space_id,space_type,observed_date,hour,occupied_seats,seat_capacity,noise_db,temperature_c,exclusion_reason
+46,OBS-010,Q102, QUIET ,2026-10-05,9,9.0,16,42.4,21.4,exact_duplicate
+47,OBS-012,Q102,Quiet Zone,2026-10-05,15,11.0,16,48.0,23.2,conflicting_observation_id

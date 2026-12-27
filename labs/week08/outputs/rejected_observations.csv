@@ -1,0 +1,9 @@
+source_row,observation_id,reason
+38,OBS-037,occupied_seats_negative
+39,OBS-038,occupied_seats_exceeds_capacity
+40,OBS-039,seat_capacity_not_positive; occupied_seats_exceeds_capacity
+41,OBS-040,hour_out_of_range
+42,OBS-041,unrecognized_or_missing_space_type
+43,OBS-042,noise_db_out_of_range
+44,OBS-043,temperature_c_out_of_range
+45,OBS-044,missing_occupied_seats

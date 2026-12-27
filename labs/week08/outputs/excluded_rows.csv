@@ -1,0 +1,11 @@
+source_row,observation_id,space_id,space_type,observed_date,hour,occupied_seats,seat_capacity,noise_db,temperature_c,exclusion_type,reason
+38,OBS-037,Q101,quiet,2026-10-08,9,-2.0,20,45.0,22.0,invalid_observation,occupied_seats_negative
+39,OBS-038,G201,group,2026-10-08,12,25.0,20,58.0,24.0,invalid_observation,occupied_seats_exceeds_capacity
+40,OBS-039,Q101,quiet,2026-10-08,9,2.0,0,40.0,22.0,invalid_observation,seat_capacity_not_positive; occupied_seats_exceeds_capacity
+41,OBS-040,Q101,computer,2026-10-08,25,5.0,20,51.0,22.0,invalid_observation,hour_out_of_range
+42,OBS-041,Q101,,2026-10-08,12,5.0,20,52.0,23.0,invalid_observation,unrecognized_or_missing_space_type
+43,OBS-042,G201,group,2026-10-08,12,5.0,20,-5.0,23.0,invalid_observation,noise_db_out_of_range
+44,OBS-043,Q101,computer,2026-10-08,12,5.0,20,55.0,50.0,invalid_observation,temperature_c_out_of_range
+45,OBS-044,Q101,quiet,2026-10-08,9,,20,40.0,22.0,invalid_observation,missing_occupied_seats
+46,OBS-010,Q102, QUIET ,2026-10-05,9,9.0,16,42.4,21.4,exact_duplicate,Exact duplicate of an earlier source row
+47,OBS-012,Q102,Quiet Zone,2026-10-05,15,11.0,16,48.0,23.2,conflicting_id,Observation ID already appeared with different content; first occurrence retained
